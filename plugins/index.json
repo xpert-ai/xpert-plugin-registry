@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-10-27T06:07:47.034Z",
-  "total": 126,
+  "updatedAt": "2026-12-16T02:19:32.493Z",
+  "total": 127,
   "official": [
     "@xpert-ai/plugin-analytics-data-xpert",
     "@xpert-ai/plugin-analytics-files",
@@ -70,6 +70,7 @@
     "@xpert-ai/plugin-lark-cli",
     "@xpert-ai/plugin-long-term-memory",
     "@xpert-ai/plugin-loop-guard",
+    "@xpert-ai/plugin-mail-connector",
     "@xpert-ai/plugin-markitdown",
     "@xpert-ai/plugin-mineru-cli",
     "@xpert-ai/plugin-model-fallback",
@@ -5707,6 +5708,62 @@
       },
       "readme": "https://github.com/xpert-ai/xpert-plugins/blob/main/xpertai/middlewares/loop-guard/README.md",
       "updatedAt": "2026-04-12T06:29:49.000Z"
+    },
+    {
+      "name": "@xpert-ai/plugin-mail-connector",
+      "packageName": "@xpert-ai/plugin-mail-connector",
+      "displayName": {
+        "en_US": "Mail Connector (IMAP/SMTP)",
+        "zh_Hans": "通用邮箱连接器（IMAP/SMTP）"
+      },
+      "description": {
+        "en_US": "Connect any corporate or standard mailbox using custom IMAP and SMTP server settings.",
+        "zh_Hans": "使用标准 IMAP 和 SMTP 服务器配置连接企业邮箱或任意标准邮箱。"
+      },
+      "level": "organization",
+      "category": "middleware",
+      "keywords": [
+        "mail",
+        "email",
+        "imap",
+        "smtp",
+        "connector",
+        "middleware"
+      ],
+      "author": {
+        "name": "XpertAI",
+        "url": "https://xpertai.cn"
+      },
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/xpert-ai/xpert-plugins.git",
+        "directory": "xpertai/connectors/mail-connector"
+      },
+      "homepage": "https://github.com/xpert-ai/xpert-plugins/tree/main/xpertai/connectors/mail-connector",
+      "icon": {
+        "type": "svg",
+        "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2563EB\"/><rect x=\"12\" y=\"18\" width=\"40\" height=\"28\" rx=\"4\" stroke=\"#FFFFFF\" stroke-width=\"3.5\"/><path d=\"M14 21L32 35L50 21\" stroke=\"#FFFFFF\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "source": {
+        "type": "npm",
+        "packageName": "@xpert-ai/plugin-mail-connector",
+        "url": "https://www.npmjs.com/package/@xpert-ai/plugin-mail-connector"
+      },
+      "license": "AGPL-3.0",
+      "targetApps": [
+        "xpert"
+      ],
+      "targetAppMeta": {
+        "xpert": {
+          "marketplace": {
+            "category": "communication",
+            "subcategory": "connector"
+          }
+        }
+      },
+      "readme": "https://github.com/xpert-ai/xpert-plugins/blob/main/xpertai/connectors/mail-connector/README.md",
+      "updatedAt": "2026-12-16T02:00:01Z",
+      "verified": true
     },
     {
       "name": "@xpert-ai/plugin-markitdown",
